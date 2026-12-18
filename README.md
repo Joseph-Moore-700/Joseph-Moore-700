@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm Joseph-Moore-700 👋
 
-<!--
-**Joseph-Moore-700/Joseph-Moore-700** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst who loves tea and guitar
 
-Here are some ideas to get you started:
+Hey all, I'm a site reliability engineer. Building things with Rust & Linux. Conversational Malay. 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Away from the keyboard:** Into sci-fi movies. Collecting hobbies faster than time.
+
+**A few things about me:** Data analyst · Kotlin.
+
+**Languages:** Learning Arabic
+
+**Daily drivers:** TypeScript & Node.js, TypeScript & React, TypeScript, React & Node.js, C#, SQL, Java
+
+**These days:** Exploring performance; Around Porto Portugal.
